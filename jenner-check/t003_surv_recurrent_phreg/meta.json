@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_surv_recurrent_phreg",
+  "source_file": "SAS_Code/SurvivalAnalysisD&D.sas",
+  "source_blob_sha": "1884ccb34bdc838dd259d3eb052cb48ff95dcc93",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "Counting-process PROC PHREG models with strata, covs(aggregate) covm, plus PROC LIFETEST; mock infsurvival data step"
+}

@@ -1,0 +1,150 @@
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     1
+
+                   Monkey                inf       Yr                     inf
+            Obs      ID      Cohort    BBA_HR    BBA_HR    RU2018_HR    BBA_RSA    RU2018_RSA    RU2018_PEP
+
+              1       1         1        187       199        206         4.2          5.2           46
+              2       2         1        183       191        212         3.2          6.4           52
+              3       3         1        179       183        218         4.4          5.0           41
+              4       4         1        175       175        224         3.4          6.2           47
+              5       5         1        171       204        230         4.6          4.8           53
+              6       6         1        167       196        236         3.6          6.0           42
+              7       7         1        163       188        242         4.8          4.6           48
+              8       8         1        159       180        201         3.8          5.8           54
+              9       9         1        155       172        207         5.0          4.4           43
+             10      10         1        151       201        213         4.0          5.6           49
+             11      11         1        188       193        219         3.0          4.2           55
+             12      12         1        184       185        225         4.2          5.4           44
+             13      13         2        188       177        226         3.2          4.0           50
+             14      14         2        184       206        232         4.4          5.2           56
+             15      15         2        180       198        238         3.4          6.4           45
+             16      16         2        176       190        197         4.6          5.0           51
+             17      17         2        172       182        203         3.6          6.2           40
+             18      18         2        168       174        209         4.8          4.8           46
+             19      19         2        164       203        215         3.8          6.0           52
+             20      20         2        160       195        221         5.0          4.6           41
+             21      21         2        197       187        227         4.0          5.8           47
+             22      22         2        193       179        233         3.0          4.4           53
+             23      23         2        189       171        239         4.2          5.6           42
+             24      24         2        185       200        198         3.2          4.2           48
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                             Dependent Variable: infBBA_HR
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Cohort                   1        368.1667        368.1667       2.43     0.1333
+                    Error                   22       3332.3333        151.4697
+                    Corrected Total         23       3700.5000
+
+                                  R-Square: 0.0995  Root MSE: 12.3073  Mean: 175.7500
+
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                             Dependent Variable: RU2018_HR
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Cohort                   1          1.0417          1.0417       0.01     0.9421
+                    Error                   22       4252.5833        193.2992
+                    Corrected Total         23       4253.6250
+
+                                  R-Square: 0.0002  Root MSE: 13.9032  Mean: 219.6250
+
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                             Dependent Variable: infBBA_RSA
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Cohort                   1          0.0417          0.0417       0.10     0.7581
+                    Error                   22          9.4233          0.4283
+                    Corrected Total         23          9.4650
+
+                                    R-Square: 0.0044  Root MSE: 0.6545  Mean: 3.9750
+
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                             Dependent Variable: RU2018_RSA
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Cohort                   1          0.0817          0.0817       0.14     0.7132
+                    Error                   22         12.9567          0.5889
+                    Corrected Total         23         13.0383
+
+                                    R-Square: 0.0063  Root MSE: 0.7674  Mean: 5.2417
+
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                             Dependent Variable: RU2018_PEP
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Cohort                   1          0.3750          0.3750       0.02     0.9024
+                    Error                   22        536.5833         24.3902
+                    Corrected Total         23        536.9583
+
+                                   R-Square: 0.0007  Root MSE: 4.9386  Mean: 47.7083
+
+

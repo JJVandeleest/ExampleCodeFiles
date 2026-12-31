@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ans_glm_repeated",
+  "source_file": "SAS_Code/ANS_Analyses.sas",
+  "source_blob_sha": "cf07d174a551ee461fd8a1290faf463058f37141",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "PROC GLM repeated-measures (infant vs 2018) with LSMEANS out=; mock data step"
+}

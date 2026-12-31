@@ -1,0 +1,254 @@
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     1
+
+                                                 The GLIMMIX Procedure
+
+                                                   Model Information              
+
+                                     Data Set                   WORK.AFF          
+                                     Response Variable          IL60              
+                                     Response Distribution      Negative Binomial 
+                                     Link Function              Log               
+                                     Variance Function          Default           
+                                     Variance Matrix            Not blocked       
+                                     Estimation Technique       Maximum Likelihood
+                                     Likelihood Approximation   Laplace           
+                                     Degrees of Freedom Method  Containment       
+
+
+                                                Class Level Information    
+
+                                             Class  Levels  Values         
+                                             -----  ------  ---------------
+                                             cage        8  1 2 3 4 5 6 7 8
+
+
+                                           Number of Observations Read     40
+                                           Number of Observations Used     40
+
+
+                                                      Dimensions          
+
+                                             G-side Cov. Parameters      1
+                                             R-side Cov. Parameters      1
+                                             Columns in X                4
+                                             Columns in Z                8
+                                             Subjects (Blocks in V)      1
+                                             Max Obs per Subject        40
+
+
+                                               Optimization Information           
+
+                                     Optimization Technique      Dual Quasi-Newton
+                                     Parameters in Optimization  6                
+                                     Lower Boundaries            2                
+                                     Upper Boundaries            0                
+                                     Fixed Effects               Not Profiled     
+                                     Starting From               GLM estimates    
+
+
+                                                   Iteration History                          
+
+                                                               Objective                   Max
+                          Iteration  Restarts  Evaluations      Function      Change  Gradient
+                          ---------  --------  -----------  ------------  ----------  --------
+                                  0         0            2  302.09521105           .  32.28226
+                                  1         0            1  300.40998751  1.68522354  15.27955
+                                  2         0            1  299.65035175  0.75963577  15.87392
+                                  3         0            2  294.91311828  4.73723347  84.38943
+                                  4         0            2  291.65818201  3.25493627  164.4961
+                                  5         0            2  289.34293776  2.31524425   323.064
+                                  6         0            1  287.78613704  1.55680072  79.20167
+                                  7         0            1  284.31974785  3.46638919  31.93266
+                                  8         0            1  283.60486293  0.71488493   22.0774
+                                  9         0            1   283.0802083  0.52465463    19.486
+                                 10         0            1  281.58515094  1.49505736  8.092423
+                                 11         0            1  281.37295311  0.21219783  4.089839
+                                 12         0            1  281.29115037  0.08180274  1.400396
+                                 13         0            1  281.27975897  0.01139140   0.67849
+                                 14         0            1  281.27824669  0.00151228  0.384353
+                                 15         0            1  281.27723992  0.00100677   0.22192
+                                 16         0            1  281.27659674  0.00064318  0.364816
+                                 17         0            2   281.2765789  0.00001784  1.074487
+                                 18         0            1  281.27580221  0.00077669  0.710411
+                                 19         0            1  281.27548966  0.00031255  0.832701
+                                 20         0            1  281.27506319  0.00042647  0.227519
+                                 21         0            1  281.27499763  0.00006556  0.051146
+                                 22         0            1  281.27499114  0.00000649  0.007531
+                                 23         0            1  281.27499077  0.00000030  1.74E-12
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                     Fit Statistics         
+
+                                            -2 Log Likelihood         281.27
+                                            AIC  (smaller is better)  293.27
+                                            AICC (smaller is better)  295.82
+                                            BIC  (smaller is better)  293.75
+                                            CAIC (smaller is better)  299.75
+                                            HQIC (smaller is better)  290.06
+
+
+                                            Fit Statistics for Conditional   
+                                                     Distribution            
+
+                                          -2 log L(IL60 | r. effects)  281.27
+                                          Pearson Chi-Square            27.61
+                                          Pearson Chi-Square / DF        0.69
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov              Standard
+                                             Parm   Estimate     Error
+                                             -----  --------  --------
+                                             cage          0         .
+                                             Scale    0.1829   0.05510
+
+
+                                              Solutions for Fixed Effects                  
+
+                                                         Standard                          
+                            Effect             Estimate     Error     DF  t Value  Pr > |t|
+                            -----------------  --------  --------  -----  -------  --------
+                            Intercept            2.4299    0.3355      7     7.24    0.0002
+                            eigenvectorweight   0.07374    0.1542     29     0.48    0.6362
+                            ffclosenessweight    0.3517    0.1576     29     2.23    0.0335
+                            age                0.008322   0.03041     29     0.27    0.7863
+
+
+                                            Type III Tests of Fixed Effects         
+
+                                                         Num    Den                 
+                                    Effect                DF     DF  F Value  Pr > F
+                                    -----------------  -----  -----  -------  ------
+                                    eigenvectorweight      1     29     0.23  0.6362
+                                    ffclosenessweight      1     29     4.98  0.0335
+                                    age                    1     29     0.07  0.7863
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     2
+
+                                                 The GLIMMIX Procedure
+
+                                                   Model Information              
+
+                                     Data Set                   WORK.AFF          
+                                     Response Variable          TNFa0             
+                                     Response Distribution      Negative Binomial 
+                                     Link Function              Log               
+                                     Variance Function          Default           
+                                     Variance Matrix            Not blocked       
+                                     Estimation Technique       Maximum Likelihood
+                                     Likelihood Approximation   Laplace           
+                                     Degrees of Freedom Method  Containment       
+
+
+                                                Class Level Information    
+
+                                             Class  Levels  Values         
+                                             -----  ------  ---------------
+                                             cage        8  1 2 3 4 5 6 7 8
+
+
+                                           Number of Observations Read     40
+                                           Number of Observations Used     40
+
+
+                                                      Dimensions          
+
+                                             G-side Cov. Parameters      1
+                                             R-side Cov. Parameters      1
+                                             Columns in X                4
+                                             Columns in Z                8
+                                             Subjects (Blocks in V)      1
+                                             Max Obs per Subject        40
+
+
+                                               Optimization Information           
+
+                                     Optimization Technique      Dual Quasi-Newton
+                                     Parameters in Optimization  6                
+                                     Lower Boundaries            2                
+                                     Upper Boundaries            0                
+                                     Fixed Effects               Not Profiled     
+                                     Starting From               GLM estimates    
+
+
+                                                   Iteration History                          
+
+                                                               Objective                   Max
+                          Iteration  Restarts  Evaluations      Function      Change  Gradient
+                          ---------  --------  -----------  ------------  ----------  --------
+                                  0         0            2  448.06711359           .  20.41002
+                                  1         0            1  447.37205017  0.69506342  17.10851
+                                  2         0            2   444.6891364  2.68291377  17.46736
+                                  3         0            2  441.80090291  2.88823349  20.80102
+                                  4         0            2  438.34067988  3.46022303  37.79425
+                                  5         0            2  437.12635018  1.21432970  57.00628
+                                  6         0            1  435.04902102  2.07732916  42.03501
+                                  7         0            1  432.97848795  2.07053307  22.32587
+                                  8         0            1  430.60155756  2.37693039   39.4535
+                                  9         0            1  429.30270843  1.29884913  21.24766
+                                 10         0            1  429.03402353  0.26868490  6.583494
+                                 11         0            1   428.8259104  0.20811313  5.135073
+                                 12         0            1  428.57763625  0.24827415  7.347981
+                                 13         0            1  428.47759319  0.10004307  2.232625
+                                 14         0            1  428.45791556  0.01967763  2.051268
+                                 15         0            1  428.44388854  0.01402703  1.344182
+                                 16         0            1  428.43587309  0.00801544  1.201214
+                                 17         0            1  428.42909689  0.00677620  0.397129
+                                 18         0            1   428.4277635  0.00133340  0.420729
+                                 19         0            1  428.42733795  0.00042555  0.082024
+                                 20         0            1  428.42726111  0.00007684    0.0687
+                                 21         0            2   428.4272571  0.00000173   7.74E-6
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                     Fit Statistics         
+
+                                            -2 Log Likelihood         428.43
+                                            AIC  (smaller is better)  440.43
+                                            AICC (smaller is better)  442.97
+                                            BIC  (smaller is better)  440.90
+                                            CAIC (smaller is better)  446.90
+                                            HQIC (smaller is better)  437.21
+
+
+                                             Fit Statistics for Conditional   
+                                                      Distribution            
+
+                                          -2 log L(TNFa0 | r. effects)  427.21
+                                          Pearson Chi-Square             35.45
+                                          Pearson Chi-Square / DF         0.89
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov              Standard
+                                             Parm   Estimate     Error
+                                             -----  --------  --------
+                                             cage   0.002634   0.02024
+                                             Scale    0.1551   0.04012
+
+
+                                              Solutions for Fixed Effects                  
+
+                                                         Standard                          
+                            Effect             Estimate     Error     DF  t Value  Pr > |t|
+                            -----------------  --------  --------  -----  -------  --------
+                            Intercept            4.9912    0.1821      6    27.41    <.0001
+                            eigenvectorweight   -0.1165    0.1435     30    -0.81    0.4231
+                            ffclosenessweight  -0.04741    0.1238     30    -0.38    0.7044
+                            ordergrp0           0.02357   0.06188     30     0.38    0.7059
+
+
+                                            Type III Tests of Fixed Effects         
+
+                                                         Num    Den                 
+                                    Effect                DF     DF  F Value  Pr > F
+                                    -----------------  -----  -----  -------  ------
+                                    eigenvectorweight      1     30     0.66  0.4231
+                                    ffclosenessweight      1     30     0.15  0.7044
+                                    ordergrp0              1     30     0.15  0.7059
+

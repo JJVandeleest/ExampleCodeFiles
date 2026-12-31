@@ -1,0 +1,64 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data FullGrowthdata_long;
+5          	do animal_ID = 1 to 12;
+6          		sex = 1 + mod(animal_ID, 2);
+7          		matriline = substr("BDJQ", 1 + mod(animal_ID, 4), 1);
+8          		posengfactor = mod(animal_ID*7, 9)/4 - 1;
+9          		propoutranked = mod(animal_ID*5, 11)/10;
+10         		nurturefactor = mod(animal_ID*3, 8)/4 - 1;
+11         		aggressivefactor = mod(animal_ID*11, 7)/3 - 1;
+12         		numhosp = mod(animal_ID, 4);
+13         		do time = 1 to 6;
+14         			bmi = 14 + 0.4*time + 0.3*posengfactor + mod(animal_ID*time*13, 10)/10;
+15         			cr = 20 + 1.5*time - 0.2*numhosp + mod(animal_ID*time*7, 10)/10;
+16         			hc = 24 + 0.8*time + 0.2*nurturefactor + mod(animal_ID*time*3, 10)/10;
+17         			output;
+18         		end;
+19         	end;
+20         run;
+
+NOTE: The data set WORK.FULLGROWTHDATA_LONG has 72 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         proc mixed data=FullGrowthdata_long covtest noclprint method=ml;
+23         	class sex matriline;
+24         	model bmi = time posengfactor propoutranked nurturefactor numhosp/s;
+25         	repeated /sub=animal_ID type = ar(1);
+26         run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+27
+28         proc mixed data=FullGrowthdata_long covtest noclprint method=ml;
+29         	class sex matriline;
+30         	model cr = time numhosp aggressivefactor/s;
+31         	repeated /sub=animal_ID type = ar(1);
+32         run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+33
+34         proc mixed data=FullGrowthdata_long covtest noclprint method=ml;
+35         	class sex matriline;
+36         	model hc = time propoutranked nurturefactor/s;
+37         	repeated /sub=animal_ID type = ar(1);
+38         run;
+NOTE: Convergence criteria met.
+NOTE: PROCEDURE MIXED used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

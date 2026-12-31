@@ -1,0 +1,62 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data aff;
+5          	do id = 1 to 40;
+6          		cage = 1 + mod(id, 8);
+7          		age = 4 + mod(id*7, 9);
+8          		ordergrp0 = mod(id*5, 4);
+9          		ranking = substr("HML", 1 + mod(id, 3), 1);
+10         		eigenvectorweight = mod(id*13, 17)/10;
+11         		ffclosenessweight = mod(id*11, 19)/10;
+12         		informationweight = mod(id*7, 23)/10;
+13         		IL60 = 3 + mod(id*17, 29) + (cage=2)*5;
+14         		TNFa0 = 40 + mod(id*19, 61)*3;
+15         		Cort = 20 + mod(id*23, 53);
+16         		output;
+17         	end;
+18         run;
+
+NOTE: The data set WORK.AFF has 40 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         proc glimmix data=aff method=laplace ic=q noreml;
+21         	class cage;
+22         	model IL60 = eigenvectorweight ffclosenessweight age /s dist=nb;
+23         	random cage;
+24         	store IL6;
+25         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: The GLIMMIX procedure generated the model item store WORK.IL6.
+NOTE: PROC GLIMMIX took the second derivatives for the standard errors from FDHESSIAN=EXACT and took Newton steps on to
+      the maximum after the default convergence criteria were met. SAS 9.4 takes forward differences of the gradient and
+      stops where they are first met. Results can differ from SAS 9.4 in the trailing digits. Specify JNUMERIC=SAS94 to
+      reproduce SAS 9.4 results.
+NOTE: PROCEDURE GLIMMIX used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.16 seconds
+      
+
+26
+27         proc glimmix data=aff method=laplace ic=q noreml;
+28         	class cage;
+29         	model tnfa0 = eigenvectorweight ffclosenessweight ordergrp0 /s dist=nb;
+30         	random cage;
+31         	store TNFa;
+32         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: The GLIMMIX procedure generated the model item store WORK.TNFA.
+NOTE: PROC GLIMMIX took the second derivatives for the standard errors from FDHESSIAN=EXACT and took Newton steps on to
+      the maximum after the default convergence criteria were met. SAS 9.4 takes forward differences of the gradient and
+      stops where they are first met. Results can differ from SAS 9.4 in the trailing digits. Specify JNUMERIC=SAS94 to
+      reproduce SAS 9.4 results.
+NOTE: PROCEDURE GLIMMIX used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.12 seconds
+      
+

@@ -1,0 +1,97 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock stand-in for NC8_AllANS.csv */
+5          data ansdata;
+6          	do MonkeyID = 1 to 24;
+7          		Cohort = 1 + (MonkeyID > 12);
+8          		infBBA_HR = 150 + mod(MonkeyID*37, 41) + 8*(Cohort=2);
+9          		YrBBA_HR = 170 + mod(MonkeyID*29, 37);
+10         		RU2018_HR = 200 + mod(MonkeyID*53, 47) - 5*(Cohort=2);
+11         		infBBA_RSA = 3 + mod(MonkeyID*17, 11)/5;
+12         		RU2018_RSA = 4 + mod(MonkeyID*19, 13)/5;
+13         		RU2018_PEP = 40 + mod(MonkeyID*23, 17);
+14         		output;
+15         	end;
+16         run;
+
+NOTE: The data set WORK.ANSDATA has 24 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         proc print data = ansdata;
+19         run;
+
+NOTE: There were 24 observations read from the data set WORK.ANSDATA.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         data ansdata2;
+22         	set ansdata;
+23         	if infBBA_HR < 120 then infBBA_HR = .;
+24         run;
+
+NOTE: There were 24 observations read from the data set WORK.ANSDATA.
+NOTE: The data set WORK.ANSDATA2 has 24 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+25
+26         proc anova data = ansdata2;
+27         	class Cohort;
+28         	model infBBA_HR = Cohort;
+29         run;
+30
+31         proc anova data = ansdata2;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32         	class Cohort;
+33         	model RU2018_HR = Cohort;
+34         run;
+35
+36         proc anova data = ansdata2;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37         	class Cohort;
+38         	model infBBA_RSA = Cohort;
+39         run;
+40
+41         proc anova data = ansdata2;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42         	class Cohort;
+43         	model RU2018_RSA = Cohort;
+44         run;
+45
+46         proc anova data = ansdata2;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         	class Cohort;
+48         	model RU2018_PEP = Cohort;
+49         run;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
