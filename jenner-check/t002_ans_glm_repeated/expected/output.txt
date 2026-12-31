@@ -1,0 +1,402 @@
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     2
+
+                                                   The GLM Procedure
+                                             Dependent Variable: infBBA_HR                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   368.166667   368.166667      2.43    0.1333
+                        Error                  22  3332.333333   151.469697                    
+                        Corrected Total        23  3700.500000                                 
+
+                                     R-Square  Coeff Var  Root MSE  infBBA_HR Mean
+                                     --------  ---------  --------  --------------
+                                     0.099491   7.002733  12.30730        175.7500
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1  368.1666667  368.1666667      2.43    0.1333
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1  368.1666667  368.1666667      2.43    0.1333
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     3
+
+                                                   The GLM Procedure
+                                             Dependent Variable: RU2018_HR                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1     1.041667     1.041667      0.01    0.9421
+                        Error                  22  4252.583333   193.299242                    
+                        Corrected Total        23  4253.625000                                 
+
+                                     R-Square  Coeff Var  Root MSE  RU2018_HR Mean
+                                     --------  ---------  --------  --------------
+                                     0.000245   6.330431  13.90321        219.6250
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Cohort           1  1.04166667   1.04166667      0.01    0.9421
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1   1.04166667   1.04166667      0.01    0.9421
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     4
+
+                                                   The GLM Procedure
+                                                  Least Squares Means    
+
+                                               Cohort    infBBA_HR LSMEAN
+                                               --------  ----------------
+                                               1               171.833333
+                                               2               179.666667
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     5
+
+                                                   The GLM Procedure
+                                        Repeated Measures Analysis of Variance 
+                                          Repeated Measures Level Information  
+
+                                                                 inf           
+                                        Dependent Variable    BBA_HR  RU2018_HR
+                                        ------------------  --------  ---------
+                                        Level of time              0          1
+
+                        Partial Correlation Coefficients from the Error SSCP Matrix / Prob > |r|
+
+                        DF = 22    infBBA_HR  RU2018_HR
+                        ---------  ---------  ---------
+                        infBBA_HR   1.000000   0.248155
+                                                 0.2536
+                        RU2018_HR   0.248155   1.000000
+                                      0.2536           
+
+                                                 E = Error SSCP Matrix
+
+                                                               time_1
+                                                 --------  ----------
+                                                 time_1    5716.58333
+
+Partial Correlation Coefficients from the Error SSCP Matrix of the Variables Defined by the Specified Transformation / Prob > |r|
+
+DF = 22     time_1
+--------  --------
+time_1    1.000000
+                  
+
+                    MANOVA Test Criteria and Exact F Statistics for the Hypothesis of no time Effect
+
+                    H = Type III SSCP Matrix for time
+                    E = Error SSCP Matrix            
+                                 
+                    S=1    M=-0.5    N=10            
+
+                       Statistic                    Value   F Value    Num DF    Den DF    Pr > F
+                       ----------------------  ----------  --------  --------  --------  --------
+                       Wilks' Lambda           0.11011014    177.80         1        22    <.0001
+                       Pillai's Trace          0.88988986    177.80         1        22    <.0001
+                       Hotelling-Lawley Trace  8.08181606    177.80         1        22    <.0001
+                       Roy's Greatest Root     8.08181606    177.80         1        22    <.0001
+
+                MANOVA Test Criteria and Exact F Statistics for the Hypothesis of no time*Cohort Effect
+
+                H = Type III SSCP Matrix for time*Cohort
+                E = Error SSCP Matrix                   
+                                        
+                S=1    M=-0.5    N=10                   
+
+                       Statistic                    Value   F Value    Num DF    Den DF    Pr > F
+                       ----------------------  ----------  --------  --------  --------  --------
+                       Wilks' Lambda           0.94541721      1.27         1        22    0.2719
+                       Pillai's Trace          0.05458279      1.27         1        22    0.2719
+                       Hotelling-Lawley Trace  0.05773408      1.27         1        22    0.2719
+                       Roy's Greatest Root     0.05773408      1.27         1        22    0.2719
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     6
+
+                                                   The GLM Procedure
+                                         Repeated Measures Analysis of Variance             
+                                    Tests of Hypotheses for Between Subjects Effects        
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1   204.187500   204.187500      0.95    0.3402
+                            Error           22  4726.625000   214.846591                    
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     7
+
+                                                   The GLM Procedure
+                                        Repeated Measures Analysis of Variance               
+                               Univariate Tests of Hypotheses for Within Subject Effects     
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          time                1  23100.18750  23100.18750    177.80    <.0001
+                          time*Cohort         1    165.02083    165.02083      1.27    0.2719
+                          Error(time)        22   2858.29167    129.92235                    
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     8
+
+                                    Obs     _NAME_      Cohort     LSMEAN     STDERR
+
+                                     1     infBBA_HR       1      171.833    3.55281
+                                     2     infBBA_HR       2      179.667    3.55281
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Cohort           2  1 2     
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    10
+
+                                                   The GLM Procedure
+                                             Dependent Variable: infBBA_RSA                    
+
+                                                        Sum of                                 
+                         Source                 DF     Squares  Mean Square   F Value    Pr > F
+                         ---------------  --------  ----------  -----------  --------  --------
+                         Model                   1  0.04166667   0.04166667      0.10    0.7581
+                         Error                  22  9.42333333   0.42833333                    
+                         Corrected Total        23  9.46500000                                 
+
+                                     R-Square  Coeff Var  Root MSE  infBBA_RSA Mean
+                                     --------  ---------  --------  ---------------
+                                     0.004402   16.46470  0.654472         3.975000
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Cohort           1  0.04166667   0.04166667      0.10    0.7581
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1   0.04166667   0.04166667      0.10    0.7581
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    11
+
+                                                   The GLM Procedure
+                                            Dependent Variable: RU2018_RSA                     
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   0.08166667   0.08166667      0.14    0.7132
+                        Error                  22  12.95666667   0.58893939                    
+                        Corrected Total        23  13.03833333                                 
+
+                                     R-Square  Coeff Var  Root MSE  RU2018_RSA Mean
+                                     --------  ---------  --------  ---------------
+                                     0.006264   14.64084  0.767424         5.241667
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            Cohort           1  0.08166667   0.08166667      0.14    0.7132
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1   0.08166667   0.08166667      0.14    0.7132
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    12
+
+                                                   The GLM Procedure
+                                                  Least Squares Means    
+
+                                              Cohort    infBBA_RSA LSMEAN
+                                              --------  -----------------
+                                              1                4.01666667
+                                              2                3.93333333
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    13
+
+                                                   The GLM Procedure
+                                         Repeated Measures Analysis of Variance 
+                                          Repeated Measures Level Information   
+
+                                                                 inf            
+                                        Dependent Variable   BBA_RSA  RU2018_RSA
+                                        ------------------  --------  ----------
+                                        Level of time              0           1
+
+                        Partial Correlation Coefficients from the Error SSCP Matrix / Prob > |r|
+
+                        DF = 22     infBBA_RSA  RU2018_RSA
+                        ----------  ----------  ----------
+                        infBBA_RSA    1.000000   -0.205738
+                                                    0.3463
+                        RU2018_RSA   -0.205738    1.000000
+                                        0.3463            
+
+                                                 E = Error SSCP Matrix
+
+                                                             time_1
+                                                 --------  --------
+                                                 time_1    26.92667
+
+Partial Correlation Coefficients from the Error SSCP Matrix of the Variables Defined by the Specified Transformation / Prob > |r|
+
+DF = 22     time_1
+--------  --------
+time_1    1.000000
+                  
+
+                    MANOVA Test Criteria and Exact F Statistics for the Hypothesis of no time Effect
+
+                    H = Type III SSCP Matrix for time
+                    E = Error SSCP Matrix            
+                                 
+                    S=1    M=-0.5    N=10            
+
+                       Statistic                    Value   F Value    Num DF    Den DF    Pr > F
+                       ----------------------  ----------  --------  --------  --------  --------
+                       Wilks' Lambda           0.41151299     31.46         1        22    <.0001
+                       Pillai's Trace          0.58848701     31.46         1        22    <.0001
+                       Hotelling-Lawley Trace  1.43005694     31.46         1        22    <.0001
+                       Roy's Greatest Root     1.43005694     31.46         1        22    <.0001
+
+                MANOVA Test Criteria and Exact F Statistics for the Hypothesis of no time*Cohort Effect
+
+                H = Type III SSCP Matrix for time*Cohort
+                E = Error SSCP Matrix                   
+                                        
+                S=1    M=-0.5    N=10                   
+
+                       Statistic                    Value   F Value    Num DF    Den DF    Pr > F
+                       ----------------------  ----------  --------  --------  --------  --------
+                       Wilks' Lambda           0.99975248      0.01         1        22    0.9418
+                       Pillai's Trace          0.00024752      0.01         1        22    0.9418
+                       Hotelling-Lawley Trace  0.00024759      0.01         1        22    0.9418
+                       Roy's Greatest Root     0.00024759      0.01         1        22    0.9418
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    14
+
+                                                   The GLM Procedure
+                                         Repeated Measures Analysis of Variance             
+                                    Tests of Hypotheses for Between Subjects Effects        
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Cohort           1   0.12000000   0.12000000      0.30    0.5918
+                            Error           22   8.91666667   0.40530303                    
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    15
+
+                                                   The GLM Procedure
+                                        Repeated Measures Analysis of Variance               
+                               Univariate Tests of Hypotheses for Within Subject Effects     
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          time                1  19.25333333  19.25333333     31.46    <.0001
+                          time*Cohort         1   0.00333333   0.00333333      0.01    0.9418
+                          Error(time)        22  13.46333333   0.61196970                    
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    16
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    17
+
+                                                   The GLM Procedure
+                                        Repeated Measures Analysis of Variance      
+                                          Repeated Measures Level Information       
+
+                                                            inf                     
+                                   Dependent Variable    BBA_HR  YrBBA_HR  RU2018_HR
+                                   ------------------  --------  --------  ---------
+                                   Level of time              1         2          3
+
+                    MANOVA Test Criteria and Exact F Statistics for the Hypothesis of no time Effect
+
+                    H = Type III SSCP Matrix for time
+                    E = Error SSCP Matrix            
+                                 
+                    S=1    M=0    N=10               
+
+                       Statistic                    Value   F Value    Num DF    Den DF    Pr > F
+                       ----------------------  ----------  --------  --------  --------  --------
+                       Wilks' Lambda           0.11088591     88.20         2        22    <.0001
+                       Pillai's Trace          0.88911409     88.20         2        22    <.0001
+                       Hotelling-Lawley Trace  8.01827799     88.20         2        22    <.0001
+                       Roy's Greatest Root     8.01827799     88.20         2        22    <.0001
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    18
+
+                                                   The GLM Procedure
+                                         Repeated Measures Analysis of Variance             
+                                    Tests of Hypotheses for Between Subjects Effects        
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Error           23  4107.944444   178.606280                    
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    19
+
+                                                   The GLM Procedure
+                                        Repeated Measures Analysis of Variance                         
+                               Univariate Tests of Hypotheses for Within Subject Effects               
+
+                                                                                         Adj Pr > F
+                Source             DF  Type III SS  Mean Square   F Value    Pr > F     G - G     H-F-L
+                -----------  --------  -----------  -----------  --------  --------  --------  --------
+                time                2  24390.19444  12195.09722     85.37    <.0001    <.0001    <.0001
+                Error(time)        46   6571.13889    142.85085                                        
+
+                                         Greenhouse-Geisser Epsilon      0.9937
+                                         Huynh-Feldt-Lecoutre Epsilon    1.0873
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026    20
+
+                                                   The GLM Procedure
+                                       Repeated Measures Analysis of Variance
+                                       Analysis of Variance of Contrast Variables
+
+
+                                               Contrast Variable: time_1                    
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Mean             1  4030.041667  4030.041667     13.52    0.0013
+                            Error           23  6856.958333   298.128623                    
+
+                                               Contrast Variable: time_2                    
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Mean             1  46200.37500  46200.37500    175.74    <.0001
+                            Error           23   6046.62500    262.89674                    
+
+                                           Means of Within Subjects Effects      
+
+                                      Level of                                   
+                                      time             N         Mean     Std Dev
+                                      --------  --------  -----------  ----------
+                                      1               24  175.7500000  12.6842936
+                                      2               24  188.7083333  10.8846888
+                                      3               24  219.6250000  13.5992727
+

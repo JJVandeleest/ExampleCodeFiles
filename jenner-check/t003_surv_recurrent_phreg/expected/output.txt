@@ -1,0 +1,550 @@
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     1
+
+                                                  The PHREG Procedure
+                                    
+                                                   Model Information          
+
+                                          Data Set            WORK.INFSURVIVAL
+                                          Dependent Variable  stop            
+                                          Censoring Variable  D_D             
+                                          Censoring Value(s)  0               
+                                          Ties Handling       BRESLOW         
+
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                                Class Level Information           
+
+                                      Class      Value       Design Variables     
+                                      ---------  -----  -----  -----  -----  -----
+                                      sex        1          1                     
+                                                 2          0                     
+                                            
+                                      matriline  B          1      0      0      0
+                                                 D          0      1      0      0
+                                                 J          0      0      1      0
+                                                 Q          0      0      0      1
+                                                 U          0      0      0      0
+
+
+                                   Summary of the Number of Event and Censored Values    
+
+                                                                                  Percent
+                               Stratum   strata       Total     Event  Censored  Censored
+                               --------  --------  --------  --------  --------  --------
+                               1         1               20        16         4     20.00
+                               2         2               20        16         4     20.00
+                               3         3               20        16         4     20.00
+                               Total                     60        48        12     20.00
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L      199.408     199.184
+                                           AIC           199.408     201.184
+                                           SBC           199.408     203.055
+
+
+                                        Testing Global Null Hypothesis: BETA=0        
+
+                                 Test                 Chi-Square        DF  Pr > ChiSq
+                                 -------------------  ----------  --------  ----------
+                                 Likelihood Ratio         0.2243         1      0.6358
+                                 Score (Model-Based)      0.2255         1      0.6349
+                                 Score (Sandwich)         0.1056         1      0.7453
+                                 Wald (Model-Based)       0.2251         1      0.6352
+                                 Wald (Sandwich)          0.1043         1      0.7467
+
+
+                                       Analysis of Maximum Likelihood Estimates                       
+                                          with Model-Based Variance Estimate                          
+
+                                                 Parameter  Standard                            Hazard
+                 Parameter                   DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                 --------------------  --------  ---------  --------  ----------  ----------  --------
+                 parity_numlivebirths         1    0.04803   0.10122      0.2251      0.6352     1.049
+
+                                       Analysis of Maximum Likelihood Estimates                            
+                                            with Sandwich Variance Estimate                                
+
+                                            Parameter  Standard    StdErr                            Hazard
+            Parameter                   DF   Estimate     Error     Ratio  Chi-Square  Pr > ChiSq     Ratio
+            --------------------  --------  ---------  --------  --------  ----------  ----------  --------
+            parity_numlivebirths         1    0.04803   0.14871     1.469      0.1043      0.7467     1.049
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     2
+
+                                                  The PHREG Procedure
+                                    
+                                                   Model Information          
+
+                                          Data Set            WORK.INFSURVIVAL
+                                          Dependent Variable  stop            
+                                          Censoring Variable  D_D             
+                                          Censoring Value(s)  0               
+                                          Ties Handling       BRESLOW         
+
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                                Class Level Information           
+
+                                      Class      Value       Design Variables     
+                                      ---------  -----  -----  -----  -----  -----
+                                      sex        1          1                     
+                                                 2          0                     
+                                            
+                                      matriline  B          1      0      0      0
+                                                 D          0      1      0      0
+                                                 J          0      0      1      0
+                                                 Q          0      0      0      1
+                                                 U          0      0      0      0
+
+
+                                   Summary of the Number of Event and Censored Values    
+
+                                                                                  Percent
+                               Stratum   strata       Total     Event  Censored  Censored
+                               --------  --------  --------  --------  --------  --------
+                               1         1               20        16         4     20.00
+                               2         2               20        16         4     20.00
+                               3         3               20        16         4     20.00
+                               Total                     60        48        12     20.00
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L      199.408     196.318
+                                           AIC           199.408     204.318
+                                           SBC           199.408     211.803
+
+
+                                        Testing Global Null Hypothesis: BETA=0        
+
+                                 Test                 Chi-Square        DF  Pr > ChiSq
+                                 -------------------  ----------  --------  ----------
+                                 Likelihood Ratio         3.0894         4      0.5430
+                                 Score (Model-Based)      3.1276         4      0.5367
+                                 Score (Sandwich)         2.0899         4      0.7192
+                                 Wald (Model-Based)       3.0806         4      0.5444
+                                 Wald (Sandwich)          1.5537         4      0.8171
+
+
+                                        Analysis of Maximum Likelihood Estimates                 
+                                           with Model-Based Variance Estimate                    
+
+                                            Parameter  Standard                            Hazard
+                       Parameter        DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                       ---------  --------  ---------  --------  ----------  ----------  --------
+                       confident         1   -0.01364   0.20778      0.0043      0.9477     0.986
+                       nervous           1    0.29726   0.24726      1.4453      0.2293     1.346
+                       gentle            1   -0.02834   0.24480      0.0134      0.9078     0.972
+                       vigilant          1    0.42985   0.28530      2.2700      0.1319     1.537
+
+                                        Analysis of Maximum Likelihood Estimates                      
+                                            with Sandwich Variance Estimate                           
+
+                                       Parameter  Standard    StdErr                            Hazard
+                  Parameter        DF   Estimate     Error     Ratio  Chi-Square  Pr > ChiSq     Ratio
+                  ---------  --------  ---------  --------  --------  ----------  ----------  --------
+                  confident         1   -0.01364   0.32623     1.570      0.0017      0.9667     0.986
+                  nervous           1    0.29726   0.32681     1.322      0.8274      0.3630     1.346
+                  gentle            1   -0.02834   0.39203     1.601      0.0052      0.9424     0.972
+                  vigilant          1    0.42985   0.44457     1.558      0.9349      0.3336     1.537
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     3
+
+                                                  The PHREG Procedure
+                                    
+                                                   Model Information          
+
+                                          Data Set            WORK.INFSURVIVAL
+                                          Dependent Variable  stop            
+                                          Censoring Variable  D_D             
+                                          Censoring Value(s)  0               
+                                          Ties Handling       BRESLOW         
+
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                                Class Level Information           
+
+                                      Class      Value       Design Variables     
+                                      ---------  -----  -----  -----  -----  -----
+                                      sex        1          1                     
+                                                 2          0                     
+                                            
+                                      matriline  B          1      0      0      0
+                                                 D          0      1      0      0
+                                                 J          0      0      1      0
+                                                 Q          0      0      0      1
+                                                 U          0      0      0      0
+
+
+                                   Summary of the Number of Event and Censored Values    
+
+                                                                                  Percent
+                               Stratum   strata       Total     Event  Censored  Censored
+                               --------  --------  --------  --------  --------  --------
+                               1         1               20        16         4     20.00
+                               2         2               20        16         4     20.00
+                               3         3               20        16         4     20.00
+                               Total                     60        48        12     20.00
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L      199.408     178.396
+                                           AIC           199.408     186.396
+                                           SBC           199.408     193.881
+
+
+                                        Testing Global Null Hypothesis: BETA=0        
+
+                                 Test                 Chi-Square        DF  Pr > ChiSq
+                                 -------------------  ----------  --------  ----------
+                                 Likelihood Ratio        21.0120         4      0.0003
+                                 Score (Model-Based)     20.9964         4      0.0003
+                                 Score (Sandwich)         9.7583         4      0.0447
+                                 Wald (Model-Based)      19.2232         4      0.0007
+                                 Wald (Sandwich)         11.3109         4      0.0233
+
+
+                                        Analysis of Maximum Likelihood Estimates                 
+                                           with Model-Based Variance Estimate                    
+
+                                            Parameter  Standard                            Hazard
+                       Parameter        DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                       ---------  --------  ---------  --------  ----------  ----------  --------
+                       d1act             1   -1.32648   0.31390     17.8578      <.0001     0.265
+                       d2act             1    0.45744   0.24595      3.4591      0.0629     1.580
+                       d1emo             1    0.07201   0.25665      0.0787      0.7790     1.075
+                       d2emo             1    0.53616   0.28745      3.4791      0.0621     1.709
+
+                                        Analysis of Maximum Likelihood Estimates                      
+                                            with Sandwich Variance Estimate                           
+
+                                       Parameter  Standard    StdErr                            Hazard
+                  Parameter        DF   Estimate     Error     Ratio  Chi-Square  Pr > ChiSq     Ratio
+                  ---------  --------  ---------  --------  --------  ----------  ----------  --------
+                  d1act             1   -1.32648   0.39818     1.268     11.0981      0.0009     0.265
+                  d2act             1    0.45744   0.38049     1.547      1.4453      0.2293     1.580
+                  d1emo             1    0.07201   0.32112     1.251      0.0503      0.8226     1.075
+                  d2emo             1    0.53616   0.39860     1.387      1.8093      0.1786     1.709
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     4
+
+                                                  The PHREG Procedure
+                                    
+                                                   Model Information          
+
+                                          Data Set            WORK.INFSURVIVAL
+                                          Dependent Variable  stop            
+                                          Censoring Variable  D_D             
+                                          Censoring Value(s)  0               
+                                          Ties Handling       BRESLOW         
+
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+
+                                   Summary of the Number of Event and Censored Values    
+
+                                                                                  Percent
+                               Stratum   strata       Total     Event  Censored  Censored
+                               --------  --------  --------  --------  --------  --------
+                               1         1               20        16         4     20.00
+                               2         2               20        16         4     20.00
+                               3         3               20        16         4     20.00
+                               Total                     60        48        12     20.00
+
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                 Model Fit Statistics       
+
+                                                         Without        With
+                                           Criterion  Covariates  Covariates
+                                           ---------  ----------  ----------
+                                           -2 LOG L      199.408     177.565
+                                           AIC           199.408     185.565
+                                           SBC           199.408     193.050
+
+
+                                        Testing Global Null Hypothesis: BETA=0        
+
+                                 Test                 Chi-Square        DF  Pr > ChiSq
+                                 -------------------  ----------  --------  ----------
+                                 Likelihood Ratio        21.8425         4      0.0002
+                                 Score (Model-Based)     22.4008         4      0.0002
+                                 Score (Sandwich)         9.3268         4      0.0534
+                                 Wald (Model-Based)      20.2285         4      0.0005
+                                 Wald (Sandwich)         11.5387         4      0.0211
+
+
+                                       Analysis of Maximum Likelihood Estimates                    
+                                          with Model-Based Variance Estimate                       
+
+                                              Parameter  Standard                            Hazard
+                    Parameter             DF   Estimate     Error  Chi-Square  Pr > ChiSq     Ratio
+                    --------------  --------  ---------  --------  ----------  ----------  --------
+                    withmom_SUPerc         1    0.02226   0.01911      1.3570      0.2441     1.023
+                    nonmother              1    0.04823   0.02359      4.1778      0.0410     1.049
+                    d1act                  1   -1.29675   0.30159     18.4874      <.0001     0.273
+                    d2act                  1    0.08722   0.25444      0.1175      0.7317     1.091
+
+                                       Analysis of Maximum Likelihood Estimates                         
+                                            with Sandwich Variance Estimate                             
+
+                                         Parameter  Standard    StdErr                            Hazard
+               Parameter             DF   Estimate     Error     Ratio  Chi-Square  Pr > ChiSq     Ratio
+               --------------  --------  ---------  --------  --------  ----------  ----------  --------
+               withmom_SUPerc         1    0.02226   0.02962     1.550      0.5646      0.4524     1.023
+               nonmother              1    0.04823   0.04140     1.755      1.3569      0.2441     1.049
+               d1act                  1   -1.29675   0.39256     1.302     10.9121      0.0010     0.273
+               d2act                  1    0.08722   0.43611     1.714      0.0400      0.8415     1.091
+
+                                                   The Jenner System             07:34 Thursday, December 31, 2026     4
+
+                                                 The LIFETEST Procedure
+
+                                                 Stratum 1: strata = 1
+
+                                            Product-Limit Survival Estimates             
+
+                                                             Survival                    
+                                                             Standard    Number    Number
+                                   stop  Survival   Failure     Error    Failed      Left
+                               --------  --------  --------  --------  --------  --------
+                                 0.000     1.0000         0         0         0        20
+                                21.000*         .         .         .         0        19
+                                24.000     0.9474    0.0526    0.0512         1        18
+                                25.000     0.8947    0.1053    0.0704         2        17
+                                27.000*         .         .         .         2        16
+                                28.000     0.8388    0.1612    0.0854         3        15
+                                31.000     0.7829    0.2171    0.0963         4        14
+                                34.000     0.7270    0.2730    0.1044         5        13
+                                35.000     0.6711    0.3289    0.1103         6        12
+                                38.000     0.6151    0.3849    0.1144         7        11
+                                41.000     0.5592    0.4408    0.1169         8        10
+                                42.000     0.5033    0.4967    0.1178         9         9
+                                45.000     0.4474    0.5526    0.1173        10         8
+                                48.000     0.3914    0.6086    0.1152        11         7
+                                49.000     0.3355    0.6645    0.1115        12         6
+                                52.000     0.2796    0.7204    0.1060        13         5
+                                55.000     0.2237    0.7763    0.0984        14         4
+                                56.000*         .         .         .        14         3
+                                59.000     0.1491    0.8509    0.0895        15         2
+                                62.000*         .         .         .        15         1
+                                63.000          0    1.0000         .        16         0
+
+                               NOTE: The marked survival times are censored observations.
+
+
+                                       Summary Statistics for Time Variable stop           
+                                                               
+                                                  Quartile Estimates                       
+
+                                               Point               95% Confidence Interval
+                                Percent     Estimate  Transform         [Lower       Upper)
+                            -----------  -----------  -----------  -----------  -----------
+                                     75       55.000  LOGLOG            45.000            .
+                                     50       45.000  LOGLOG            34.000       52.000
+                                     25       34.000  LOGLOG            24.000       42.000
+
+
+                                                             Standard
+                                                       Mean     Error
+                                                   --------  --------
+                                                     44.221     3.065
+
+                                                 The LIFETEST Procedure
+
+                                                 Stratum 2: strata = 2
+
+                                            Product-Limit Survival Estimates             
+
+                                                             Survival                    
+                                                             Standard    Number    Number
+                                   stop  Survival   Failure     Error    Failed      Left
+                               --------  --------  --------  --------  --------  --------
+                                 0.000     1.0000         0         0         0        20
+                                43.000*         .         .         .         0        19
+                                52.000     0.9474    0.0526    0.0512         1        18
+                                55.000     0.8947    0.1053    0.0704         2        17
+                                61.000*         .         .         .         2        16
+                                64.000     0.8388    0.1612    0.0854         3        15
+                                70.000     0.7829    0.2171    0.0963         4        14
+                                73.000     0.7270    0.2730    0.1044         5        13
+                                79.000     0.6711    0.3289    0.1103         6        12
+                                82.000          .         .         .         7        11
+                                82.000     0.5592    0.4408    0.1169         8        10
+                                85.000     0.5033    0.4967    0.1178         9         9
+                                91.000     0.4474    0.5526    0.1173        10         8
+                                94.000     0.3914    0.6086    0.1152        11         7
+                               100.000     0.3355    0.6645    0.1115        12         6
+                               103.000     0.2796    0.7204    0.1060        13         5
+                               103.000*         .         .         .        13         4
+                               106.000     0.2097    0.7903    0.0999        14         3
+                               112.000     0.1398    0.8602    0.0877        15         2
+                               121.000*         .         .         .        15         1
+                               124.000          0    1.0000         .        16         0
+
+                               NOTE: The marked survival times are censored observations.
+
+
+                                       Summary Statistics for Time Variable stop           
+                                                               
+                                                  Quartile Estimates                       
+
+                                               Point               95% Confidence Interval
+                                Percent     Estimate  Transform         [Lower       Upper)
+                            -----------  -----------  -----------  -----------  -----------
+                                     75      106.000  LOGLOG            91.000            .
+                                     50       91.000  LOGLOG            73.000      103.000
+                                     25       73.000  LOGLOG            52.000       85.000
+
+
+                                                             Standard
+                                                       Mean     Error
+                                                   --------  --------
+                                                     89.821     5.218
+
+                                                 The LIFETEST Procedure
+
+                                                 Stratum 3: strata = 3
+
+                                            Product-Limit Survival Estimates             
+
+                                                             Survival                    
+                                                             Standard    Number    Number
+                                   stop  Survival   Failure     Error    Failed      Left
+                               --------  --------  --------  --------  --------  --------
+                                 0.000     1.0000         0         0         0        20
+                                66.000*         .         .         .         0        19
+                                84.000     0.9474    0.0526    0.0512         1        18
+                                90.000     0.8947    0.1053    0.0704         2        17
+                               102.000*         .         .         .         2        16
+                               105.000     0.8388    0.1612    0.0854         3        15
+                               108.000     0.7829    0.2171    0.0963         4        14
+                               117.000     0.7270    0.2730    0.1044         5        13
+                               120.000     0.6711    0.3289    0.1103         6        12
+                               123.000     0.6151    0.3849    0.1144         7        11
+                               126.000     0.5592    0.4408    0.1169         8        10
+                               135.000     0.5033    0.4967    0.1178         9         9
+                               138.000     0.4474    0.5526    0.1173        10         8
+                               141.000     0.3914    0.6086    0.1152        11         7
+                               141.000*         .         .         .        11         6
+                               144.000          .         .         .        12         5
+                               144.000     0.2610    0.7390    0.1076        13         4
+                               147.000     0.1957    0.8043    0.0985        14         3
+                               159.000     0.1305    0.8695    0.0846        15         2
+                               177.000*         .         .         .        15         1
+                               183.000          0    1.0000         .        16         0
+
+                               NOTE: The marked survival times are censored observations.
+
+
+                                       Summary Statistics for Time Variable stop           
+                                                               
+                                                  Quartile Estimates                       
+
+                                               Point               95% Confidence Interval
+                                Percent     Estimate  Transform         [Lower       Upper)
+                            -----------  -----------  -----------  -----------  -----------
+                                     75      147.000  LOGLOG           138.000            .
+                                     50      138.000  LOGLOG           117.000      144.000
+                                     25      117.000  LOGLOG            84.000      135.000
+
+
+                                                             Standard
+                                                       Mean     Error
+                                                   --------  --------
+                                                    134.030     6.649
+
+
+                                Summary of the Number of Censored and Uncensored Values  
+
+                                                                                  Percent
+                                Stratum  strata       Total    Failed  Censored  Censored
+                               --------  --------  --------  --------  --------  --------
+                                      1  1               20        16         4     20.00
+                                      2  2               20        16         4     20.00
+                                      3  3               20        16         4     20.00
+                                  Total                  60        48        12     20.00
+
+                                                 The LIFETEST Procedure
+
+                              Testing Homogeneity of Survival Curves for stop over Strata
+
+
+                                                    Rank Statistics       
+
+                                              strata    Log-Rank  Wilcoxon
+                                              --------  --------  --------
+                                              1           12.547    616.00
+                                              2            2.990    -47.00
+                                              3          -15.537   -569.00
+
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     strata           1         2         3
+                                     --------  --------  --------  --------
+                                     1          2.66339  -1.31383  -1.34956
+                                     2         -1.31383   8.20538  -6.89155
+                                     3         -1.34956  -6.89155   8.24111
+
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     strata           1         2         3
+                                     --------  --------  --------  --------
+                                     1           7031.3   -3481.5   -3549.8
+                                     2          -3481.5   13209.9   -9728.4
+                                     3          -3549.8   -9728.4   13278.2
+
+
+                                             Test of Equality over Strata        
+
+                                                                             Pr >
+                                      Test       Chi-Square        DF  Chi-Square
+                                      ---------  ----------  --------  ----------
+                                      Log-Rank      70.2586         2      <.0001
+                                      Wilcoxon      59.7622         2      <.0001
+                                      -2Log(LR)      9.4928         2      0.0087
+

@@ -1,0 +1,100 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock stand-in for surv.infsurvival: 3 recurrent-event intervals per animal */
+5          data infsurvival;
+6          	do Animal_ID = 1 to 20;
+7          		sex = 1 + mod(Animal_ID, 2);
+8          		matriline = substr("BDJQU", 1 + mod(Animal_ID, 5), 1);
+9          		parity_numlivebirths = 1 + mod(Animal_ID*3, 6);
+10         		confident = mod(Animal_ID*7, 11)/4 - 1;
+11         		nervous = mod(Animal_ID*5, 13)/5 - 1;
+12         		gentle = mod(Animal_ID*3, 7)/3 - 1;
+13         		vigilant = mod(Animal_ID*11, 9)/4 - 1;
+14         		d1act = mod(Animal_ID*13, 10)/4 - 1.2;
+15         		d2act = mod(Animal_ID*17, 12)/5 - 1.1;
+16         		d1emo = mod(Animal_ID*19, 8)/3 - 1;
+17         		d2emo = mod(Animal_ID*23, 9)/4 - 1;
+18         		nonmother = 35 + mod(Animal_ID*31, 25);
+19         		withmom_suckling = 0.3 + mod(Animal_ID*37, 40)/100;
+20         		start = 0;
+21         		do strata = 1 to 3;
+22         			stop = start + 20 + mod(Animal_ID*strata*7, 45);
+23         			D_D = (mod(Animal_ID + strata*3 + floor(d2act*3), 3) ne 0);
+24         			output;
+25         			start = stop;
+26         		end;
+27         	end;
+28         run;
+
+NOTE: The data set WORK.INFSURVIVAL has 60 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         proc phreg data=infsurvival covs(aggregate) covm;
+31         	class sex matriline;
+32         	model (start stop)*D_D(0) =  parity_numlivebirths;
+33         	strata strata;
+34         	id Animal_ID;
+35         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         proc phreg data=infsurvival covs(aggregate) covm;
+38         	class sex matriline;
+39         	model (start stop)*D_D(0) =  confident nervous gentle vigilant ;
+40         	strata strata;
+41         	id Animal_ID;
+42         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         proc phreg data=infsurvival covs(aggregate) covm;
+45         	class sex matriline;
+46         	model (start stop)*D_D(0) =  d1act d2act d1emo d2emo ;
+47         	strata Strata;
+48         	id Animal_ID;
+49         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+50
+51         proc phreg data=infsurvival covs(aggregate) covm ;
+52         	model (start stop)*D_D(0) =  withmom_SUPerc nonmother d1act d2act/ ;
+53         	withmom_SUPerc = withmom_suckling*100;
+54         	strata Strata;
+55         	id Animal_ID;
+56         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+57
+58         proc lifetest data = infsurvival outsurv=surv1;
+59         	time stop*D_D(0);
+60         	strata strata;
+61         run;
+NOTE: The LOGLOG transform is used to compute the confidence limits for the quartiles of the survivor distribution and the confidence limit for the survivor function. To suppress using this transform, specify CONFTYPE=LINEAR in the PROC LIFETEST statement.
+NOTE: The data set WORK.SURV1 has 61 observations and 7 variables.
+NOTE: PROCEDURE LIFETEST used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+

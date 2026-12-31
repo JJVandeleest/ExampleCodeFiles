@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_aff_glimmix_nb",
+  "source_file": "SAS_Code/AFF&Health_AnalysisCode.sas",
+  "source_blob_sha": "86e2563d9300ac65324c9b7edc3e4786566785a7",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "PROC GLIMMIX negative-binomial models with random cage; mock data step (PROC PLM plotting omitted)"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_surv_groups_phreg",
+  "source_file": "SAS_Code/SurvivalAnalysisD&D.sas",
+  "source_blob_sha": "1884ccb34bdc838dd259d3eb052cb48ff95dcc93",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "Tertile grouping data step with PROC FORMAT, then PROC PHREG; mock infsurvival data step"
+}

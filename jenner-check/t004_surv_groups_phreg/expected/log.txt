@@ -1,0 +1,78 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc format;
+5              value groups
+6                 1     = "Low"
+7                 2     = "Middle"
+8                 3 = "High";
+9          run;
+NOTE: Format GROUPS has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10
+11         data infsurvival;
+12         	do Animal_ID = 1 to 20;
+13         		d1act = mod(Animal_ID*13, 10)/4 - 1.2;
+14         		d2act = mod(Animal_ID*17, 12)/5 - 1.1;
+15         		nonmother = 35 + mod(Animal_ID*31, 25);
+16         		withmom_suckling = 0.3 + mod(Animal_ID*37, 40)/100;
+17         		start = 0;
+18         		do strata = 1 to 3;
+19         			stop = start + 20 + mod(Animal_ID*strata*7, 45);
+20         			D_D = (mod(Animal_ID + strata*3 + floor(d2act*3), 3) ne 0);
+21         			output;
+22         			start = stop;
+23         		end;
+24         	end;
+25         run;
+
+NOTE: The data set WORK.INFSURVIVAL has 60 observations and 9 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         data survival_groups;
+28         	set infsurvival (keep = Animal_ID start stop strata D_D nonmother withmom_suckling d1act d2act);
+29         	if nonmother < 41.17 then nonmother_group = 1;
+30         	if (nonmother > 41.169 & nonmother < 52.51) then nonmother_group = 2;
+31         	if nonmother > 52.511 then nonmother_group = 3;
+32         	if withmom_suckling < .4143 then SUmom_group = 1;
+33         	if (withmom_suckling > .41429 & withmom_suckling < 0.63) then SUmom_group = 2;
+34         	if withmom_suckling > 0.63 then SUmom_group =3;
+35         	if d2act < -1.011785 then d2act_group = 1;
+36         	if (d2act > -1.011786 & d2act < 0.631747) then d2act_group = 2;
+37         	if d2act > 0.6317469 then d2act_group =3;
+38         	label stop="Age in days";
+39         	label nonmother_group="Time away from mom";
+40         	label SUmom_group="Time with mom spent nursing";
+41         	label d2act_group="Day 2 Activity Score";
+42         	label strata = "Event";
+43         	format nonmother_group groups. sumom_group groups. d2act_group groups.;
+44         run;
+
+NOTE: There were 60 observations read from the data set WORK.INFSURVIVAL.
+NOTE: The data set WORK.SURVIVAL_GROUPS has 60 observations and 12 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45
+46         proc phreg data=survival_groups covs(aggregate) covm ;
+47         	model (start stop)*D_D(0) = nonmother withmom_suckling/ ;
+48         	strata Strata;
+49         	id Animal_ID;
+50         run;
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: PROCEDURE PHREG used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.00 seconds
+      
+

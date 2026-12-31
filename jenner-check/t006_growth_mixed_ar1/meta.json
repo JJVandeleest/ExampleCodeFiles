@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_growth_mixed_ar1",
+  "source_file": "SAS_Code/SurvivalAnalysisD&D.sas",
+  "source_blob_sha": "1884ccb34bdc838dd259d3eb052cb48ff95dcc93",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "PROC MIXED growth models with AR(1) repeated structure; mock FullGrowthdata_long data step"
+}

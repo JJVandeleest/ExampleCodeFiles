@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ans_anova_cohort",
+  "source_file": "SAS_Code/ANS_Analyses.sas",
+  "source_blob_sha": "cf07d174a551ee461fd8a1290faf463058f37141",
+  "source_commit": "f16ccc9341cd024c5110821a50d9a658f06ce420",
+  "notes": "PROC ANOVA of heart rate, RSA and PEP by cohort; mock CSV replaced by a generated data step"
+}
